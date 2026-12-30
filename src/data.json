@@ -1,0 +1,39 @@
+{
+    "books": [
+        {
+            "title": "Wings of Fire",
+            "author": "A. P. J. Abdul Kalam",
+            "genre": "Biography",
+            "isbn": "9788173711466"
+        },
+        {
+            "title": "The Alchemist",
+            "author": "Paulo Coelho",
+            "genre": "Fiction",
+            "isbn": "9780061122415"
+        },
+        {
+            "title": "Python Crash Course",
+            "author": "Eric Matthes",
+            "genre": "Programming",
+            "isbn": "9781593279288"
+        }
+    ],
+    "members": [
+        {
+            "name": "Demo Member",
+            "email": "member@example.com"
+        },
+        {
+            "name": "varun",
+            "email": "varun@gmail.com"
+        }
+    ],
+    "loans": [
+        {
+            "book_isbn": "9781593279288",
+            "member_email": "varun@gmail.com",
+            "due_date": "2027-01-13"
+        }
+    ]
+}
